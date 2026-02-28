@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-tranquil",
+      "description": "A tranquil landscape representing emotional well-being",
+      "imageUrl": "https://picsum.photos/seed/mood1/1200/400",
+      "imageHint": "tranquil landscape"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User profile placeholder",
+      "imageUrl": "https://picsum.photos/seed/user1/100/100",
+      "imageHint": "user portrait"
+    }
+  ]
+}
